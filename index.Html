@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pearl &amp; Co. | Milk Tea Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#home">Pearl &amp; Co.</a>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">Our story</a>
+    <a href="#visit">Visit us</a>
+  </nav>
+  <button class="cart" id="cartBtn" aria-label="Order summary">Order: <span id="cartCount">0</span> items · ₱<span id="cartTotal">0</span></button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Your sweetness is your happiness!.</h1>
+      <p>Milk tea, fruit tea, coffee and snacks, made to order. Pick your sweetness, pick your ice, and we'll handle the rest.</p>
+      <a class="btn" href="#menu">See the menu</a>
+    </div>
+    <div class="cup-wrap" aria-hidden="true">
+      <div class="cup">
+        <div class="straw"></div>
+        <div class="lid"></div>
+        <div class="drink">
+          <div class="pearls">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2>Menu</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-cat="milk">Milk tea</button>
+      <button class="tab" data-cat="fruit">Fruit tea</button>
+      <button class="tab" data-cat="coffee">Coffee</button>
+      <button class="tab" data-cat="frappe">Frappe</button>
+      <button class="tab" data-cat="snacks">Snacks</button>
+      <button class="tab" data-cat="takehome">Take-home</button>
+    </div>
+
+    <div class="grid" id="grid">
+      <article class="item" data-cat="milk"><img src="images/Pearl & Co Brown Sugar Milk Tea.png" alt="Brown sugar milk tea" loading="lazy"><h3>Brown Sugar Milk Tea</h3><p>Black tea, fresh milk, tiger-striped brown sugar syrup.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="milk"><img src="images/Pearl & Co. Caramel Milk Tea.png" alt="Classic pearl milk tea" loading="lazy"><h3>Classic Pearl Milk Tea</h3><p>Our classic milk tea with chewy tapioca pearls.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="milk"><img src="images/Taro Milk Tea with Luke 1_37.png" alt="Taro milk tea" loading="lazy"><h3>Taro Milk Tea</h3><p>Real taro paste blended with creamy milk tea.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="milk"><img src="images/Refreshing Pearl & Co. Matcha Boba Delight (1).png" alt="Matcha milk tea" loading="lazy"><h3>Matcha Milk Tea</h3><p>Ceremonial-grade matcha, lightly sweet and grassy.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="milk"><img src="images/Pearl & Co. Wintermelon Milk Tea.png" alt="Wintermelon milk tea" loading="lazy"><h3>Wintermelon Milk Tea</h3><p>Caramel-like wintermelon with oolong and milk.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="milk"><img src="images/Okinawa Milk Tea with Tapioca Pearls.png" alt="Okinawa milk tea" loading="lazy"><h3>Okinawa Milk Tea</h3><p>Roasted brown sugar and black tea with a toasty finish.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="milk"><img src="images/Cookies-and-Cream Pearl Milk Tea.png" alt="Cookies and cream milk tea" loading="lazy"><h3>Cookies and Cream Milk Tea</h3><p>Creamy milk tea blended with crushed chocolate cookies.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+
+      <article class="item" data-cat="fruit"><img src="images/Lemon Fruit Tea Advertisement with Fresh Citrus.png" alt="Lemon fruit tea" loading="lazy"><h3>lemon fruit tea</h3><p>lemon tea shaken with sweetness and sour!.</p><div class="row"><b>₱85/₱99</b><button class="add" data-price="85">Add</button></div></article>
+      <article class="item" data-cat="fruit"><img src="images/Mango Fruit Tea 22 oz by Pearl & Co.png" alt="Mango Fruit tea" loading="lazy"><h3>Mango fruit tea</h3><p>mango with some tea and nata!.</p><div class="row"><b>₱130</b><button class="add" data-price="130">Add</button></div></article>
+      <article class="item" data-cat="fruit"><img src="images/Lychee Fruit Tea with Matthew 19_26.png" alt="Lychee oolong" loading="lazy"><h3>Lychee Oolong</h3><p>Light oolong with lychee fruit and syrup.</p><div class="row"><b>₱115</b><button class="add" data-price="115">Add</button></div></article>
+      <article class="item" data-cat="fruit"><img src="images/Strawberry Fruit Tea in Bloom.png" alt="Strawberry fresh tea" loading="lazy"><h3>Strawberry Fresh Tea</h3><p>Real strawberries muddled into green tea.</p><div class="row"><b>₱125</b><button class="add" data-price="125">Add</button></div></article>
+      <article class="item" data-cat="fruit"><img src="images\Green Apple Fruit Tea Delight.png" alt="Refreshing Green Apple="lazy"><h3>Strawberry Fresh Tea</h3><p>Real strawberries muddled into green tea.</p><div class="row"><b>₱125</b><button class="add" data-price="125">Add</button></div></article>
+      <article class="item" data-cat="fruit"><img src="images\Watermelon Fruit Tea Summer Poster.png" alt="A sweet and nice watermelon" loading="lazy"><h3>Strawberry Fresh Tea</h3><p>Real strawberries muddled into green tea.</p><div class="row"><b>₱125</b><button class="add" data-price="125">Add</button></div></article>
+      
+
+      <article class="item" data-cat="coffee"><img src="images/matcha.webp" alt="Dirty Matcha latte" loading="lazy"><h3>Dirty Matcha</h3><p>A delicious Matcha Latte!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+      <article class="item" data-cat="coffee"><img src="images/iced.webp" alt="Iced Caramel Latte" loading="lazy"><h3>Iced Caramel Latte</h3><p>A delicious creamy Iced Caramel Latte!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+      <article class="item" data-cat="coffee"><img src="images/cold brew.webp" alt=" Cold brew" loading="lazy"><h3>Cold Brew</h3><p>A delicious and relaxing cold brew!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+      <article class="item" data-cat="coffee"><img src="images/spanishlatte.webp" alt="Spanish latte" loading="lazy"><h3>Spanish Latte</h3><p>A heavenly taste!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+      <article class="item" data-cat="coffee"><img src="images/mocha.webp" alt="mocha" loading="lazy"><h3>Mocha</h3><p>A coffee that make you feel comfy!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+      <article class="item" data-cat="coffee"><img src="images/caramel.webp" alt="Caramel Machiato" loading="lazy"><h3>Caramel Machiato</h3><p>A must try Coffee!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+      <article class="item" data-cat="coffee"><img src="images/vanilla.webp" alt="Vanilla" loading="lazy"><h3>Vanilla</h3><p>A Creamy and relaxing taste!.</p><div class="row"><b>₱105/120</b><button class="add" data-price="105">Add</button></div></article>
+
+      <article class="item" data-cat="frappe"><img src="images\Oreo Frappe Promotional Poster.png" alt="Cookies and Cream Frappe" loading="lazy"><h3>Cookies and Cream Frappe</h3><p>Blended cookies and cream topped with whipped cream.</p><div class="row"><b>₱110</b><button class="add" data-price="110">Add</button></div></article>
+      <article class="item" data-cat="frappe"><img src="images\Mocha Frappe Indulgence.png" alt="Icy blended coffee and chocolate="lazy"><h3>Cookies and Cream Frappe</h3><p>Blended cookies and cream topped with whipped cream.</p><div class="row"><b>₱110</b><button class="add" data-price="110">Add</button></div></article>
+      <article class="item" data-cat="frappe"><img src="images\strawberry frappe.jpg" alt="Sweet blended Strawberry and cream" loading="lazy"><h3>Cookies and Cream Frappe</h3><p>Blended cookies and cream topped with whipped cream.</p><div class="row"><b>₱110</b><button class="add" data-price="110">Add</button></div></article>
+       <article class="item" data-cat="frappe"><img src="images\matcha frappe.jpg" alt="A blended matcha lightly sweet and cream" loading="lazy"><h3>Cookies and Cream Frappe</h3><p>Blended cookies and cream topped with whipped cream.</p><div class="row"><b>₱110</b><button class="add" data-price="110">Add</button></div></article>
+      <article class="item" data-cat="frappe"><img src="images\pistacio frappe.jpg" alt="A creamy, lightly sweet Pistacio" loading="lazy"><h3>Cookies and Cream Frappe</h3><p>Blended cookies and cream topped with whipped cream.</p><div class="row"><b>₱110</b><button class="add" data-price="110">Add</button></div></article>
+
+      <article class="item" data-cat="snacks"><img src="images/Pearl & Co. Crispy Chicken Bites.png" alt="Crispy Chicken Bites"><h3>Crispy Chicken Bites</h3><p>Salty, crunchy and served with your choice of sauce.</p><div class="row"><b>₱30</b><button class="add" data-price="30">Add</button></div></article>
+      <article class="item" data-cat="snacks"><img src="images/Pearl & Co. Nachos Feast.png" alt="Nachos"><h3>Nachos</h3><p>Crispy, delicious nachos in every bite!</p><div class="row"><b>₱40</b><button class="add" data-price="40">Add</button></div></article>
+      <article class="item" data-cat="snacks"><img src="images/Pearl & Co. Takoyaki Delight.png" alt="Takoyaki"><h3>Takoyaki</h3><p>Takoyaki with sauce, mayo and bonito flakes. Pick your flavor.</p><div class="row"><b>₱95</b><button class="add" data-price="95">Add</button></div></article>
+      <article class="item" data-cat="snacks"><img src="images/Pearl & Co. Mochi Donut Delight.png" alt="Mochi Donut"><h3>Mochi Donut</h3><p>Chewy, lightly sweet. Ask for today's flavor.</p><div class="row"><b>₱20</b><button class="add" data-price="20">Add</button></div></article>
+
+      <article class="item" data-cat="takehome"><h3>Pearl Kit (serves 4)</h3><p>Uncooked tapioca pearls and brown sugar syrup for home.</p><div class="row"><b>₱280</b><button class="add" data-price="280">Add</button></div></article>
+      <article class="item" data-cat="takehome"><h3>Tea Bag Box (10 pcs)</h3><p>Our black, jasmine and oolong blends.</p><div class="row"><b>₱220</b><button class="add" data-price="220">Add</button></div></article>
+      <article class="item" data-cat="takehome"><h3>Reusable Tumbler</h3><p>500 ml insulated tumbler with a wide straw. Get ₱10 off every drink you refill in it.</p><div class="row"><b>₱450</b><button class="add" data-price="450">Add</button></div></article>
+      <article class="item" data-cat="takehome"><h3>Gift Card</h3><p>Loadable from ₱200. Good for any drink or snack.</p><div class="row"><b>₱200</b><button class="add" data-price="200">Add</button></div></article>
+    </div>
+
+    <p class="note">Every drink: sweetness 0 / 30 / 50 / 70 / 100% and ice levels. Add-ons ₱15 each: pearls, pudding, cream cheese foam, nata, aloe.</p>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Our story</h2>
+    <p>Pearl &amp; Co. started as a single cart with one rule. Pearls are cooked in small batches and thrown out after four hours. We still do that. Our tea is brewed in-house each morning, and our fruit is cut daily.</p>
+  </section>
+
+  <section class="visit" id="visit">
+    <h2>Visit us</h2>
+    <div class="visit-grid">
+      <div><h3>Address</h3><p>Blk 53 Lot 154 Ph2A Walnut St. Manila Hills San Jose Rodriguez Rizal</p></div>
+      <div><h3>Hours</h3><p>Mon to Fri: 10 AM to 10 PM<br>Sat and Sun: 9 AM to 11 PM</p></div>
+      <div><h3>Contact</h3><p>0981 694 3487<br>Pearl%Co.@gmail.com<br>Fb Page: Pearl%Co.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer><p>© 2026 Pearl &amp; Co. All rights reserved.</p></footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
